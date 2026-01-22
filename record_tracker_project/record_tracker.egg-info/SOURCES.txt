@@ -1,6 +1,0 @@
-record_tracker.py
-setup.py
-record_tracker.egg-info/PKG-INFO
-record_tracker.egg-info/SOURCES.txt
-record_tracker.egg-info/dependency_links.txt
-record_tracker.egg-info/top_level.txt
